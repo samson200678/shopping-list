@@ -1,0 +1,11 @@
+ body { font-family: Arial;
+     padding: 20px; }
+
+    li { margin: 10px 0; }
+    
+    .purchased {
+      text-decoration: red;
+      background-color: bisque
+    }
+    
+    button { margin-left: 10px; }
